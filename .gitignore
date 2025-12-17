@@ -17,3 +17,4 @@ venv.bak/
 neo4j_import.log
 neo4j_test.log
 data/db/
+test_neo4j_connection.py
